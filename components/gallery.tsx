@@ -15,51 +15,33 @@ const galleryImages: GalleryImage[] = [
   {
     id: 1,
     url: "/romantic-couple-at-sunset-beach.jpg",
-    message: "Our first date at the beach",
-    date: "January 15, 2023",
+    message: "Our first Eye Contact",
+    date: "December 30, 2022",
   },
   {
     id: 2,
     url: "/couple-laughing-together-cafe.jpg",
-    message: "When you made me laugh so hard",
-    date: "March 22, 2023",
+    message: "Our First Night Out",
+    date: "March 09, 2022",
   },
   {
     id: 3,
     url: "/couple-mountain-hike.png",
-    message: "Our adventure to the mountains",
-    date: "May 10, 2023",
+    message: "Our First Adventerous Out Of Station Date Heheheh",
+    date: "December 20, 2023",
   },
   {
     id: 4,
     url: "/romantic-candlelight-dinner.png",
-    message: "That special dinner night",
-    date: "July 4, 2023",
+    message: "Our First Romantic Diwali Together",
+    date: "November 09, 2023",
   },
   {
     id: 5,
     url: "/couple-dancing.png",
-    message: "Dancing under the stars",
-    date: "August 18, 2023",
-  },
-  {
-    id: 6,
-    url: "/couple-cooking-kitchen.png",
-    message: "Cooking our favorite meal",
-    date: "September 30, 2023",
-  },
-  {
-    id: 7,
-    url: "/couple-autumn-park-leaves.jpg",
-    message: "Fall walks in the park",
-    date: "October 25, 2023",
-  },
-  {
-    id: 8,
-    url: "/couple-cozy-home-winter.jpg",
-    message: "Cozy nights at home",
-    date: "December 15, 2023",
-  },
+    message: "Happy Birthday My Pooookieee I Love Youuu",
+    date: "December 16, 2025",
+  }
 ]
 
 export function Gallery() {
