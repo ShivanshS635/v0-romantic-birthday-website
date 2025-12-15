@@ -14,31 +14,31 @@ interface GalleryImage {
 const galleryImages: GalleryImage[] = [
   {
     id: 1,
-    url: "/romantic-couple-at-sunset-beach.jpg",
+    url: "/eye-contact.jpeg",
     message: "Our first Eye Contact",
     date: "December 30, 2022",
   },
   {
     id: 2,
-    url: "/couple-laughing-together-cafe.jpg",
+    url: "/night-out.jpeg",
     message: "Our First Night Out",
     date: "March 09, 2022",
   },
   {
     id: 3,
-    url: "/couple-mountain-hike.png",
+    url: "/kuruk.jpeg",
     message: "Our First Adventerous Out Of Station Date Heheheh",
     date: "December 20, 2023",
   },
   {
     id: 4,
-    url: "/romantic-candlelight-dinner.png",
+    url: "/diwali.jpeg",
     message: "Our First Romantic Diwali Together",
     date: "November 09, 2023",
   },
   {
     id: 5,
-    url: "/couple-dancing.png",
+    url: "/pookie.jpeg",
     message: "Happy Birthday My Pooookieee I Love Youuu",
     date: "December 16, 2025",
   }
